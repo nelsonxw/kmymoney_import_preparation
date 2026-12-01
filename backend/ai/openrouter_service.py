@@ -16,7 +16,7 @@ class OpenRouterClassificationError(Exception):
 class OpenRouterService:
     """OpenRouter AI service for transaction classification."""
 
-    MODEL = "xingchen-agi/xing4.0-29b-a4b:free"
+    MODEL = "baidu/ernie-5.5-flash-preview:free"
 
     def __init__(self, api_key: str):
         self.api_key = api_key
